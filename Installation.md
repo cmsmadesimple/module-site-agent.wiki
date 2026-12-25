@@ -18,7 +18,7 @@ Download the XML for each module you need and upload it separately in **CMSMS â†
 | [[MAMS]] | [MAMS-1.2.3-siteagent.1.xml](https://github.com/cmsmadesimple/module-site-agent/releases/download/v0.6.0/MAMS-1.2.3-siteagent.1.xml) | Protected pages and membership commands. Requires CMSMSExt 1.5.4 and SmartyExt 1.0 or newer. |
 | [[News]] | [News-2.51.15-siteagent.1.xml](https://github.com/cmsmadesimple/module-site-agent/releases/download/v0.6.0/News-2.51.15-siteagent.1.xml) | Authenticated article commands and a fix for published article URLs. |
 | [[LISE]] | [LISE-1.5.8-siteagent.1.xml](https://github.com/cmsmadesimple/module-site-agent/releases/download/v0.6.0/LISE-1.5.8-siteagent.1.xml) | Commands for individual list instances and batch imports. |
-| Backups | [Backups-1.1.0.xml](https://github.com/magalh/CMSMS-Backups/releases/download/v1.1.0/Backups-1.1.0.xml) (requires repository access) | Backup sets, verification, restore, deletion, restore history and schedules. Requires CmsJobManager 1.0.0 or newer. |
+| Backups | [Backups-1.1.0.xml](https://raw.githubusercontent.com/wiki/cmsmadesimple/module-site-agent/downloads/Backups-1.1.0.xml) | Backup sets, verification, restore, deletion, restore history and schedules. Requires CmsJobManager 1.0.0 or newer. |
 
 After installation, check that the module is active. In SiteAgent, enable the commands you need under **Group permissions** and review **My commands**. Refresh the assistantâ€™s tool list. See [[Security]] for details.
 
