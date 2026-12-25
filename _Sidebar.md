@@ -15,6 +15,7 @@
 
 **Optional modules**
 
+* [Module XML downloads](https://github.com/cmsmadesimple/module-site-agent/wiki/Installation#optional-module-downloads)
 * [[LISE]]
 * [[MAMS]]
 

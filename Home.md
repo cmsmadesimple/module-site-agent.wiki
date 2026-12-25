@@ -50,4 +50,4 @@ For a first test, use an account that can list pages and try this request.
 
 - [[Troubleshooting]] covers missing tools, expired access and rejected changes.
 - [Command reference](https://github.com/cmsmadesimple/module-site-agent/blob/main/docs/commands.md) lists built-in tools, arguments and the authentication contract for developers.
-- [Release downloads](https://github.com/cmsmadesimple/module-site-agent/releases) include the SiteAgent installer. See [[Installation]] for the separate [experimental companion downloads](https://github.com/cmsmadesimple/module-site-agent/releases/tag/v0.6.0).
+- [Release downloads](https://github.com/cmsmadesimple/module-site-agent/releases) include the SiteAgent installer. [Download the optional MAMS, News, LISE and Backups XML files](https://github.com/cmsmadesimple/module-site-agent/wiki/Installation#optional-module-downloads).
