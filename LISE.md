@@ -5,7 +5,7 @@ LISE was written by **@jomorg**.
 > [!WARNING]
 > The optional LISE package distributed with SiteAgent contains **experimental third-party patches**. These patches do **not** come from the official LISE developer. **Use at your own risk!**
 
-[Download LISE-1.5.8-siteagent.1.xml](https://github.com/cmsmadesimple/module-site-agent/releases/download/v0.6.0/LISE-1.5.8-siteagent.1.xml) · [[Installation and upgrade notes|Installation]]
+[Download LISE-1.5.8-siteagent.1.xml](https://raw.githubusercontent.com/wiki/cmsmadesimple/module-site-agent/downloads/LISE-1.5.8-siteagent.1.xml) · [[Installation and upgrade notes|Installation]]
 
 Install the optional LISE build described in [[Installation]] if you need these features. A LISE instance is one list, such as **LISEArticles** or **LISEEvents**. Each instance has its own fields, categories and commands.
 

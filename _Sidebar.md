@@ -15,7 +15,7 @@
 
 **Optional modules**
 
-* [Module XML downloads](https://github.com/cmsmadesimple/module-site-agent/wiki/Installation#optional-module-downloads)
+* [[Module directory|Module-directory]]
 * [[LISE]]
 * [[MAMS]]
 
@@ -28,4 +28,4 @@
 **Help**
 
 * [[Troubleshooting]]
-* [Downloads](https://github.com/cmsmadesimple/module-site-agent/releases)
+* [SiteAgent releases](https://github.com/cmsmadesimple/module-site-agent/releases)

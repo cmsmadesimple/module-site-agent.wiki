@@ -11,18 +11,7 @@ Choose the SiteAgent XML from **Assets** on the [SiteAgent release](https://gith
 
 ## Optional module downloads
 
-Download the XML for each module you need and upload it separately in **CMSMS → Module Manager**. News, LISE and MAMS are hosted on the [SiteAgent v0.6.0 release](https://github.com/cmsmadesimple/module-site-agent/releases/tag/v0.6.0). You can use those downloads without downgrading SiteAgent.
-
-| Module | XML download | What it adds |
-| --- | --- | --- |
-| [[MAMS]] | [MAMS-1.2.3-siteagent.1.xml](https://github.com/cmsmadesimple/module-site-agent/releases/download/v0.6.0/MAMS-1.2.3-siteagent.1.xml) | Protected pages and membership commands. Requires CMSMSExt 1.5.4 and SmartyExt 1.0 or newer. |
-| [[News]] | [News-2.51.15-siteagent.1.xml](https://github.com/cmsmadesimple/module-site-agent/releases/download/v0.6.0/News-2.51.15-siteagent.1.xml) | Authenticated article commands and a fix for published article URLs. |
-| [[LISE]] | [LISE-1.5.8-siteagent.1.xml](https://github.com/cmsmadesimple/module-site-agent/releases/download/v0.6.0/LISE-1.5.8-siteagent.1.xml) | Commands for individual list instances and batch imports. |
-| Backups | [Backups-1.1.0.xml](https://raw.githubusercontent.com/wiki/cmsmadesimple/module-site-agent/downloads/Backups-1.1.0.xml) | Backup sets, verification, restore, deletion, restore history and schedules. Requires CmsJobManager 1.0.0 or newer. |
-
-After installation, check that the module is active. In SiteAgent, enable the commands you need under **Group permissions** and review **My commands**. Refresh the assistant’s tool list. See [[Security]] for details.
-
-**Backups** provides its own SiteAgent commands. The connected user needs **Manage Backups**. Start with `backups-list` and `backups-settings-get`. Restore and deletion require explicit confirmation and the revision returned by `backups-verify`. The built-in `db-dump` command works independently.
+Open the [SiteAgent module directory](https://github.com/cmsmadesimple/module-site-agent/wiki/Module-directory) for **Backups, LISE, MAMS and News**. Each entry has a direct XML download, requirements and setup notes. Install each XML separately through **Module Manager**.
 
 **Already using News, LISE or MAMS?** Each companion is a full module that replaces files in the existing module directory. Compare any customizations first. These are SiteAgent builds, separate from the upstream module releases. Module Manager displays `1.5.8-beta.2-siteagent.1` for LISE and `1.2.3-beta.2-siteagent.1` for MAMS. Those internal versions let CMSMS upgrade the existing LISE and MAMS `beta.1` builds. The News XML uses `2.51.15-siteagent.1` internally and can upgrade 2.51.14. If your installed version is equal or newer, stop and check compatibility before continuing.
 

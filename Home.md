@@ -32,6 +32,8 @@ For a first test, use an account that can list pages and try this request.
 
 ## Optional modules
 
+[Browse the module directory](https://github.com/cmsmadesimple/module-site-agent/wiki/Module-directory) for Backups, LISE, MAMS and News installers, requirements and setup instructions.
+
 | Page | What you can do |
 | --- | --- |
 | [[LISE]] | Choose an instance, preview a batch of items, check categories and undo a recent import. |
@@ -50,4 +52,4 @@ For a first test, use an account that can list pages and try this request.
 
 - [[Troubleshooting]] covers missing tools, expired access and rejected changes.
 - [Command reference](https://github.com/cmsmadesimple/module-site-agent/blob/main/docs/commands.md) lists built-in tools, arguments and the authentication contract for developers.
-- [Release downloads](https://github.com/cmsmadesimple/module-site-agent/releases) include the SiteAgent installer. [Download the optional MAMS, News, LISE and Backups XML files](https://github.com/cmsmadesimple/module-site-agent/wiki/Installation#optional-module-downloads).
+- [Release downloads](https://github.com/cmsmadesimple/module-site-agent/releases) include the SiteAgent installer.
